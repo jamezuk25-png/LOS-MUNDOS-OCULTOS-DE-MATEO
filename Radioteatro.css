@@ -1,0 +1,121 @@
+/* radioteatro.css */
+body {
+    background-color: #cb5b5b;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+    font-family: 'IBM Plex Sans Thai', cursive;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+header a {
+    color: white !important;
+    text-decoration: none !important;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1; 
+}
+
+.contenedor-carrusel {
+    background-color: #f4f4f4;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    flex-grow: 1; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: 'IBM Plex Sans Thai', sans-serif;
+    color: #333333; 
+}
+
+.card {
+    background-color: #d19a9a;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 40px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    color: white;
+    box-sizing: border-box; 
+    
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    min-height: 350px; 
+}
+
+/* Para que la imagen no rompa el diseño cuando aparezca */
+.imagen-episodio {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.btn-reproducir {
+    background-color: rgba(255, 255, 255, 0.25); 
+    border-radius: 50px; 
+    border: none; 
+    padding: 10px 40px; 
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    backdrop-filter: blur(5px); 
+    transition: background 0.3s ease;
+}
+
+.btn-reproducir:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.contenedor-carrusel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.swiper {
+    width: 100%;
+    max-width: 400px; 
+    padding-bottom: 50px; 
+    overflow: hidden;
+}
+
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.swiper-pagination-bullet {
+    background-color: #a35d5d !important; 
+    width: 12px;
+    height: 12px;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #a35d5d !important;
+    opacity: 1;
+    transform: scale(1.3); 
+}

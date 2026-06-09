@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Radioteatro - Los Mundos Ocultos de Mateo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="Radioteatro.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+    <header>
+        <a href="index.html">←</a> <h1>Radioteatro</h1>
+    </header>
+
+    <main class="contenedor-carrusel">
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                
+             <section class="card red swiper-slide">
+               <div class="contenido-texto">
+                    <h2>MATEO Y LOS SUPERHÉROES</h2>
+                    <p>Al convertir su visita al hospital en una emocionante misión. Mateo descubre que los médicos y sus instrumentos son valientes aliados que lo ayudan a prepararse para su gran aventura.</p>
+                </div>
+    
+                <img src="assets/imagen-episodio.jpg" class="imagen-episodio" style="display:none;">
+ 
+                <button class="btn-reproducir" onclick="toggleAudio('audio1', this)">Reproducir</button>
+                <audio id="audio1" src="assets/episodio1.mp3"></audio>
+             </section>
+
+                <section class="card red swiper-slide">
+                    <div class="contenido-texto">
+                        <h2>MATEO Y EL MAPA EMOCIONAL</h2>
+                        <p>Cuando Mateo se siente abrumado por la tristeza en el hospital, el doctor Luis lo ayuda Y enseña que compartir sus emociones es el primer paso para sentirse mejor.</p>
+                    </div>
+                    <button class="btn-reproducir" onclick="toggleAudio('audio2', this)">Reproducir</button>
+                    <audio id="audio2" src="assets/episodio2.mp3"></audio>
+                </section>
+
+                <section class="card red swiper-slide">
+                    <div class="contenido-texto">
+                        <h2>MATEO Y LAS GOTAS DE VALENTÍA</h2>
+                        <p>Al transformar el miedo a la inyección en una reparación para su "nave espacial", Mateo aprende que ser valiente es convertirse en el capitán de su propia salud.</p>
+                    </div>
+                    <button class="btn-reproducir" onclick="toggleAudio('audio3', this)">Reproducir</button>
+                    <audio id="audio3" src="assets/episodio3.mp3"></audio>
+                </section>
+                
+                <section class="card red swiper-slide">
+                    <div class="contenido-texto">
+                        <h2>MATEO Y LA ARMADURA INVISIBLE</h2>
+                        <p>Al convertir el lavado de manos en un juego para activar una armadura invisible, Mateo descubre que la higiene es su superpoder secreto para protegerse y ganar cada aventura.</p>
+                    </div>
+                    <button class="btn-reproducir" onclick="toggleAudio('audio4', this)">Reproducir</button>
+                    <audio id="audio4" src="assets/episodio4.mp3"></audio>
+                </section>
+                
+                
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
